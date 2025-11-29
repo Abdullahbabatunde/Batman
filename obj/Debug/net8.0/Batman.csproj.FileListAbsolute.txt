@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\Project\Batman\bin\Debug\net8.0\Batman.exe
+C:\Users\USER\Desktop\Project\Batman\bin\Debug\net8.0\Batman.deps.json
+C:\Users\USER\Desktop\Project\Batman\bin\Debug\net8.0\Batman.runtimeconfig.json
+C:\Users\USER\Desktop\Project\Batman\bin\Debug\net8.0\Batman.dll
+C:\Users\USER\Desktop\Project\Batman\bin\Debug\net8.0\Batman.pdb
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.AssemblyInfo.cs
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.dll
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\refint\Batman.dll
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.pdb
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\Batman.genruntimeconfig.cache
+C:\Users\USER\Desktop\Project\Batman\obj\Debug\net8.0\ref\Batman.dll
